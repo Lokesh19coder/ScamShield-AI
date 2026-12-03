@@ -1,0 +1,28 @@
+.placeholder-page {
+  display: grid;
+  min-height: calc(100vh - 76px);
+  padding: 32px 24px;
+  place-items: center;
+  color: #e8f1ff;
+  background: #080f1f;
+}
+
+.placeholder-card {
+  width: min(100%, 620px);
+  padding: clamp(30px, 6vw, 64px);
+  background: #0d172a;
+  border: 1px solid #1c2d48;
+  border-radius: 22px;
+}
+
+.placeholder-card h1 {
+  margin: 15px 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  letter-spacing: -0.05em;
+}
+
+.placeholder-card p {
+  margin: 0 0 28px;
+  color: #9bacbf;
+  line-height: 1.7;
+}
